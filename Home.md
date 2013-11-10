@@ -1,3 +1,4 @@
 Welcome to the Cakebox-light wiki!
 
+* [Comment installer PHP5.4, Node.js, Composer, Bower ?](https://github.com/Cakebox/Cakebox-light/wiki/packages)
 * [Comment installer Cakebox-light ?](https://github.com/Cakebox/Cakebox-light/wiki/setup)
