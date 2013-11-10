@@ -24,8 +24,6 @@ Si votre version est inférieur à 5.4 ou que PHP n'est pas installé :
 				```
 				deb http://packages.dotdeb.org squeeze all
 				deb-src http://packages.dotdeb.org squeeze all
-				deb http://packages.dotdeb.org squeeze-php54 all
-				deb-src http://packages.dotdeb.org squeeze-php54 all
 				```
 			</dd>
 
@@ -34,8 +32,6 @@ Si votre version est inférieur à 5.4 ou que PHP n'est pas installé :
 				```
 				deb http://packages.dotdeb.org wheezy all
 				deb-src http://packages.dotdeb.org wheezy all
-				deb http://packages.dotdeb.org wheezy-php55 all
-				deb-src http://packages.dotdeb.org wheezy-php55 all
 				```
 			</dd>
 		</dl>
