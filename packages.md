@@ -24,6 +24,12 @@ Zend Engine v2.4.0, Copyright (c) 1998-2012 Zend Technologies
 
 Si vous rencontrer une erreur veuillez vous référer à ce lien [Source PHP5.4](http://memo-linux.com/installer-php-5-4-sur-debian-squeeze/)
 
+- Installez curl ensuite :
+
+```
+aptitude install php5-curl
+```
+
 #### Installation Composer 
 
 ```
