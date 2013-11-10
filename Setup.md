@@ -1,0 +1,43 @@
+Assurez vous d'avoir bien installé tous les [packages](https://github.com/Cakebox/Cakebox-light/wiki/packages) nécessaire pour l'installation de CakeBox-light
+
+
+Aperçu:
+
+![Cakebox-light](http://i.imgur.com/eML5KZD.png "Cakebox-light")
+
+## Comment installer Cakebox-light ?
+
+Depuis votre terminal exécuter les commandes suivantes :
+
+```
+cd /var/www/
+git clone https://github.com/Cakebox/Cakebox-light.git cakebox/
+cd ./cakebox/
+composer install
+bower install # (si vous êtes en root bower install --allow-root #)
+```
+
+Cakebox est multiusers, mais le fichier de configuration par défaut se trouve a cet endroit : app/conf/default.php
+
+Ajouter votre répertoire contenant vos fichiers en modifiant cette ligne 
+
+`$app["cakebox.root"] = "/var/www/"; // Root directory Cakebox have to scan`
+
+Exemple : 
+
+`$app["cakebox.root"] = "/home/download";`
+
+Si vous dupliquez ce fichier et que vous le renommé avec le nom d'utilisateur de vos utilisateurs HTTP, le bon fichier de conf sera donc chargé pour tel utilisateur.
+
+Il ne reste plus qu'a configurer votre serveur web en vous inspirant des exemples présents dans le dépôt.
+
+Avec Apache 
+
+`apache2-vhost.conf.example`
+
+Avec nginx
+
+`nginx-vhost.conf.example`
+
+**Attention**: /access/ est très important et ne peut être changé dans la configuration du serveur web sans modifications dans le code source de Cakebox !
+
