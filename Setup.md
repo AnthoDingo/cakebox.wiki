@@ -12,7 +12,13 @@ composer install
 bower install # (si vous êtes en root exécuter cette commande : bower install --allow-root #)
 ```
 
-Cakebox est multiusers, mais le fichier de configuration par défaut se trouve a cet endroit : **app/conf/default.php**
+Cakebox est multiusers, mais le fichier de configuration par défaut se trouve a cet endroit : **app/conf/default.php.list**
+
+Copier le contenu du fichier dans le fichier default.php
+
+```
+cp default.php.list default.php
+```
 
 **2 -** Ajouter votre répertoire contenant vos fichiers en modifiant cette ligne 
 
