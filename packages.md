@@ -1,5 +1,7 @@
 #### Installation PHP5.4
 
+Si votre version est inférieur à 5.4 ou que PHP n'est pas installé :
+
 `nano /etc/apt/sources.list`
 
 Ajouter cette ligne à la fin du fichier :
