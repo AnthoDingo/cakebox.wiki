@@ -45,6 +45,8 @@ Si votre version est inférieur à 5.4 ou que PHP n'est pas installé :
 		```
 		wget http://www.dotdeb.org/dotdeb.gpg
 		sudo apt-key add dotdeb.gpg
+		sudo apt-get update
+		sudo apt-get upgrade
 		sudo apt-get install php5 php5-curl
 		```
 		
