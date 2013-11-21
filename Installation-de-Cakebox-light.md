@@ -1,6 +1,6 @@
 #### Comment installer Cakebox-light ?
 
-**IMPORTANT** Assurez vous d'avoir bien installé tous les [packages](https://github.com/Cakebox/Cakebox-light/wiki/packages) nécessaire pour l'installation de CakeBox-light
+**IMPORTANT** Assurez vous d'avoir bien installé tous les [packages](https://github.com/Cakebox/Cakebox-light/wiki/Installation-des-prerequis) nécessaire pour l'installation de CakeBox-light
 
 **1 -** Depuis votre terminal exécuter les commandes suivantes :
 
