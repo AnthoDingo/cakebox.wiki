@@ -90,7 +90,6 @@ sudo apt-get install python-software-properties build-essential
 sudo add-apt-repository ppa:chris-lea/node.js
 sudo apt-get update
 sudo apt-get install nodejs npm
-sudo npm install -g n
 ```
   	</dd>
 
@@ -103,7 +102,6 @@ tar xzvf node-latest.tar.gz && cd node-v*
 ./configure
 make
 make install
-npm install -g n
 ```
   	</dd>
 </dl>
