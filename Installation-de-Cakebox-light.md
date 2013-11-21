@@ -6,8 +6,8 @@
 
 ```
 cd /var/www/
-git clone https://github.com/Cakebox/Cakebox-light.git cakebox/
-cd ./cakebox/
+git clone https://github.com/Cakebox/Cakebox-light.git cakebox
+cd cakebox/
 composer install
 bower install # (si vous êtes en root exécuter cette commande : bower install --allow-root #)
 ```
@@ -17,10 +17,10 @@ Cakebox est multiusers, mais le fichier de configuration par défaut se trouve a
 Copier le contenu du fichier dans le fichier default.php
 
 ```
-cp default.php.list default.php
+cp default.php.dist default.php
 ```
 
-**2 -** Ajouter votre répertoire contenant vos fichiers en modifiant cette ligne 
+**2 -** Ajouter le répertoire contenant vos fichiers a scanner en modifiant cette ligne 
 
 ```
 $app["cakebox.root"] = "/var/www/"; // Root directory Cakebox have to scan
@@ -29,7 +29,7 @@ $app["cakebox.root"] = "/var/www/"; // Root directory Cakebox have to scan
 Exemple : 
 
 ```
-$app["cakebox.root"] = "/home/download";
+$app["cakebox.root"] = "/home/downloads";
 ```
 
 Si vous dupliquez ce fichier et que vous le renommé avec le nom d'utilisateur de vos utilisateurs HTTP, le bon fichier de conf sera donc chargé pour tel utilisateur.
