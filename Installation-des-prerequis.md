@@ -63,7 +63,7 @@ Zend Engine v2.4.0, Copyright (c) 1998-2012 Zend Technologies
 	</dd>
 </dl>
 
-Si vous rencontrer une erreur veuillez vous référer à ce lien [Source PHP](http://www.dotdeb.org/instructions/)
+Si vous rencontrez une erreur veuillez vous référer à ce lien [Source PHP](http://www.dotdeb.org/instructions/)
 
 ***
 
