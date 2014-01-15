@@ -71,16 +71,17 @@ Si vous rencontrez une erreur, veuillez vous référer à ce lien [Source PHP](h
 
 ```
 sudo apt-get install curl git
-mkdir -p ~/software
-cd ~/software
-curl -s http://getcomposer.org/installer | php
-ln -vs ~/software/composer.phar /usr/bin/composer
+cd /tmp
+curl -sS https://getcomposer.org/installer | php
 chmod +x composer.phar
+mv composer.phar /usr/bin/composer.phar
 ```
 
 ***
 
 #### Installation Node.js & npm
+
+NodeJS et npm sont installés pour pourvoir utiliser Bower uniquement.
 
 <dl>
   	<dt>Ubuntu</dt>
@@ -97,6 +98,7 @@ sudo apt-get install nodejs npm
   	<dd>
 ```
 sudo apt-get install python g++ make
+cd /tmp
 wget -N http://nodejs.org/dist/node-latest.tar.gz
 tar xzvf node-latest.tar.gz && cd node-v*
 ./configure
