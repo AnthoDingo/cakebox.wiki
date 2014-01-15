@@ -9,7 +9,7 @@ cd /var/www/
 git clone https://github.com/Cakebox/Cakebox-light.git cakebox
 cd cakebox/
 git checkout tags/latest
-composer install
+composer.phar install
 bower install # (si vous êtes en root exécuter cette commande : bower install --allow-root #)
 ```
 
