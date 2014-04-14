@@ -13,6 +13,21 @@ Une fois l'installation d'Apache il vous suffit de lancer le script `apache.sh` 
 
     ./apache.sh
 
+**Pour ISPConfig:**
+
+Ne pas crée de sous domaines dans ISPConfig, créé seulement un record dns de type A vers votre serveur.
+
+Exemple pour sousdomain.domain.tld
+
+    `sousdomain A ip-du-serv`
+
+Lancer le script `apache.sh`
+
+Puis modifier le fichier `sousdomain.domain.tld` dans `/etc/apache2/sites-available/` en remplaçant la ligne :
+
+    `NameVirtualHost ip:80`
+
+Par l'IP correspondante.
 ***
 
 #### Quelques infos sur les informations à fournir pendant l’exécution du script :
@@ -24,4 +39,3 @@ Quel est le chemin du répertoire d'installation de Cakebox ? _//le répertoire 
 Quel est le chemin du répertoire de scan de Cakebox ? _//le répertoire que la Cakebox-light devra scanner pour lire vos films. Ex:  `/home/films/`_
 
 Et voila, c'est fini !  Bon stream !
-
