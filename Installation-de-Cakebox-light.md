@@ -12,12 +12,21 @@ composer.phar install
 bower install # (si vous êtes en root exécuter cette commande : bower install --allow-root #)
 ```
 
-Cakebox est multiusers, mais le fichier de configuration par défaut se trouve a cet endroit : **app/config/default.php.dist**
+Cakebox est multiusers, mais le fichier de configuration par défaut se trouve a cet endroit : **config/default.php.dist**
 
 Copier le contenu du fichier dans le fichier default.php
 
 ```
 cp default.php.dist default.php
+```
+
+Pour gérer le mode multiuser, il faut créer un fichier de configuration pour chaque utilisateur HTTP dans le dossier **config/**
+Le bon fichier de conf sera donc chargé pour tel utilisateur.
+
+exemple :
+```
+config/user1.php
+config/user2.php
 ```
 
 **2 -** Ajouter le répertoire contenant vos fichiers a scanner en modifiant cette ligne 
@@ -32,7 +41,7 @@ Exemple :
 $app["cakebox.root"] = "/home/downloads";
 ```
 
-Si vous dupliquez ce fichier et que vous le renommé avec le nom d'utilisateur de vos utilisateurs HTTP, le bon fichier de conf sera donc chargé pour tel utilisateur.
+
 
 **3 -** Il ne reste plus qu'a configurer votre serveur web en vous inspirant des exemples présents dans le dépôt.
 
