@@ -10,7 +10,7 @@ Rendez vous à la racine de Cakebox et faite :
 ./cakebox.sh install
 ```
 
-#### Installation manuel : 
+#### Installation manuelle : 
 
 **1 -** Depuis votre terminal exécuter les commandes suivantes :
 
