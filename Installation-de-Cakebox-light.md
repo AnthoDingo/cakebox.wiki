@@ -7,6 +7,7 @@
 Rendez vous à la racine de Cakebox et faite : 
 
 ```
+chmod +x cakebox.sh
 ./cakebox.sh install
 ```
 
