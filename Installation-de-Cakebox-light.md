@@ -7,7 +7,7 @@
 Rendez vous à la racine de Cakebox et faite : 
 
 ```
-./cakebox.sh
+./cakebox.sh install
 ```
 
 #### Installation manuel : 
