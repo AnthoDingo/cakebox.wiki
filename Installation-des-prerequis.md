@@ -1,14 +1,5 @@
 ### Installation version PHP 5.4 ou supérieur
 
-#### Installation automatique des prérequis + cakebox en prime ! :
-
-Rendez vous à la racine de Cakebox et faite : 
-
-```
-chmod +x cakebox.sh
-./cakebox.sh install-full
-```
-
 #### Installation manuelle des prérequis : 
 
 Si votre version est inférieur à 5.4 ou que PHP n'est pas installé :
