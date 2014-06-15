@@ -1,1 +1,0 @@
-Si vous rencontrer un problème suivez ce [lien](https://github.com/Cakebox/Cakebox-light/wiki/Something-went-wrong) 
