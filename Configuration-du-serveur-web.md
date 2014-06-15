@@ -4,7 +4,7 @@ Configuration de la Cakebox-light pour pouvoir y accéder depuis un sous-domaine
 
 La solution la plus propre est d'utiliser un sous-domaine qui vous permettra de bien différencier votre cakebox du reste de votre domaine.
 
-<b>Note :</b> Si vous voulez utiliser un sous-domaine, il vous faut d'abord créer le sous-domaine. 
+<b>Note :</b> Si vous voulez utiliser un sous-domaine, il vous faut d'abord le créer. 
 Soit par le panel de votre hébergeur, soit via bind. Ce tutoriel ne détaille pas la façon de créer un sous-domaine pour votre serveur. 
 
 Si Apache n'est pas installé sur votre serveur :
