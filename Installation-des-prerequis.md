@@ -1,5 +1,14 @@
 ### Installation version PHP 5.4 ou supérieur
 
+#### Installation automatique des prérequis + cakebox en prime ! :
+
+Rendez vous à la racine de Cakebox et faite : 
+
+```
+chmod +x cakebox.sh
+./cakebox.sh install-full
+```
+
 #### Installation manuelle des prérequis : 
 
 Si votre version est inférieur à 5.4 ou que PHP n'est pas installé :
@@ -74,7 +83,6 @@ NodeJS et npm sont installés pour pourvoir utiliser Bower uniquement.
      sudo add-apt-repository ppa:chris-lea/node.js
      sudo apt-get update
      sudo apt-get install nodejs npm
-     sudo npm install npm -g
 
 #####Debian
 

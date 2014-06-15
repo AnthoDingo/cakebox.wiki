@@ -4,11 +4,20 @@
 
 #### Installation automatique :
 
++ Si vous avez installé les prérequis : 
+
 Rendez vous à la racine de Cakebox et faite : 
 
 ```
 chmod +x cakebox.sh
-./cakebox.sh install
+./cakebox.sh install-cakebox
+```
+
++ Sinon faite une installation compléte :
+
+```
+chmod +x cakebox.sh
+./cakebox.sh install-full
 ```
 
 #### Installation manuelle : 
@@ -67,6 +76,11 @@ apache2-vhost.conf.example
 ```
 nginx-vhost.conf.example
 ```
+
+Dans le dossier [script](https://github.com/Cakebox/Cakebox-light/tree/master/scripts) de Cakebox pour trouverez deux script d'installation automatique Apache pour :
+
+* [sous-domaine](https://github.com/Cakebox/Cakebox-light/blob/master/scripts/apache-subdomain.sh)
+* [Alias](https://github.com/Cakebox/Cakebox-light/blob/master/scripts/apache-alias.sh)
 
 
 **Attention**: /access/ est très important et ne peut être changé dans la configuration du serveur web sans modifications dans le code source de Cakebox !

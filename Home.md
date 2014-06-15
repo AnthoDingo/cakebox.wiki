@@ -1,4 +1,4 @@
-Bienvenue sur la page Cakebox-light wiki!
+Bienvenue sur la page Cakebox-light wiki! test
 
 * [Comment installer les prérequis PHP5, Node.js, Composer, Bower ?](https://github.com/Cakebox/Cakebox-light/wiki/Installation-des-prerequis)
 * [Comment installer Cakebox-light ?](https://github.com/Cakebox/Cakebox-light/wiki/Installation-de-Cakebox-light)
