@@ -11,7 +11,7 @@ Si Apache n'est pas installé sur votre serveur :
 
     apt-get install apache2
 
-Une fois l'installation d'Apache si vous voulez utiliser Cakebox-light avec un sous-domaine :
+Une fois l'installation d'Apache  terminé si vous voulez utiliser Cakebox-light avec un sous-domaine :
 
 	chmod +x apache-subdomain
     ./apache-subdomain.sh
