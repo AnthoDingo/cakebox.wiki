@@ -83,6 +83,6 @@ Dans le dossier [script](https://github.com/Cakebox/Cakebox-light/tree/master/sc
 * [Alias](https://github.com/Cakebox/Cakebox-light/blob/master/scripts/apache-alias.sh)
 
 
-**Attention**: /access/ est très important et ne peut être changé dans la configuration du serveur web sans modifications dans le code source de Cakebox !
+**Attention**: /access/ est très important et ne peut être changé dans la configuration du serveur web sans modifications dans le fichier de configuration de Cakebox ! (variable cakebox.access)
 
 **4 -** Pour accéder a votre CakeBox, si vous avez tous bien configuré, il vous suffit de tapez l'adresse **cakebox.yourdomain.com** dans votre navigateur.
