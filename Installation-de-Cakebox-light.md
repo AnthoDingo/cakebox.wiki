@@ -10,14 +10,12 @@ Rendez vous à la racine de Cakebox et faite :
 
 ```
 bash cakebox.sh install-cakebox $(wget https://raw.githubusercontent.com/Cakebox/Cakebox-light/master/cakebox.sh)
-
 ```
 
 + Sinon faite une installation compléte :
 
 ```
 bash cakebox.sh install-full $(wget https://raw.githubusercontent.com/Cakebox/Cakebox-light/master/cakebox.sh)
-
 ```
 
 #### Installation manuelle : 
