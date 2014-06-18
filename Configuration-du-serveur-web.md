@@ -8,8 +8,9 @@ La solution la plus propre est d'utiliser un sous-domaine qui vous permettra de 
 Soit par le panel de votre hébergeur, soit via bind. Ce tutoriel ne détaille pas la façon de créer un sous-domaine pour votre serveur. 
 
 - Si Apache n'est pas installé sur votre serveur :
-
+```
     apt-get install apache2
+```
 
 Une fois l'installation d'Apache  terminé si vous voulez utiliser Cakebox-light avec un sous-domaine rendez vous dans votre dossier d'installation `Cakebox/scripts/apache2.4/` :
 
