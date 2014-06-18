@@ -4,12 +4,14 @@ Deux solutions :
 
 * Automatiquement : 
 
-Lancer simplement la commande `cakebox.sh update`
+Dans votre dossier Cakebox, lancer simplement la commande `cakebox.sh update`
 
 * Manuellement :
 
 ```
-git pull origin master
+git fetch --tags
+$LASTEST=$(git describe --abbrev=0)
+git checkout tags/$LASTEST
 composer self-update
 bower update --allow-root
 ```

@@ -9,15 +9,15 @@
 Rendez vous à la racine de Cakebox et faite : 
 
 ```
-chmod +x cakebox.sh
-./cakebox.sh install-cakebox
+bash cakebox.sh install-cakebox $(wget https://raw.githubusercontent.com/Cakebox/Cakebox-light/master/cakebox.sh)
+
 ```
 
 + Sinon faite une installation compléte :
 
 ```
-chmod +x cakebox.sh
-./cakebox.sh install-full
+bash cakebox.sh install-full $(wget https://raw.githubusercontent.com/Cakebox/Cakebox-light/master/cakebox.sh)
+
 ```
 
 #### Installation manuelle : 
@@ -28,6 +28,8 @@ chmod +x cakebox.sh
 cd /var/www/
 git clone https://github.com/Cakebox/Cakebox-light.git cakebox
 cd cakebox/
+$LASTEST=$(git describe --abbrev=0)
+git checkout tags/$LASTEST
 composer.phar install
 bower install # (si vous êtes en root exécuter cette commande : bower install --allow-root #)
 ```
