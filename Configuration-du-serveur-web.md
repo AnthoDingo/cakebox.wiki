@@ -69,6 +69,8 @@ Puis modifier le fichier `sousdomain.domain.tld` dans `/etc/apache2/sites-availa
 Par l'IP correspondante.
 ***
 
+https://github.com/Cakebox/Cakebox-light/issues/46
+
 #### Quelques infos sur les informations à fournir pendant l’exécution du script :
 
 Nom du sous-domaine ?  _//rentrez ici l'adresse de votre sous-domaine cakebox.domain.com_
