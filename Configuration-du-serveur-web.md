@@ -60,7 +60,7 @@ Exemple pour sousdomain.domain.tld
 
     `sousdomain A ip-du-serv`
 
-Lancer le script `apache-subdomain.sh`
+Lancer le script `apache2.2-subdomain.sh`
 
 Puis modifier le fichier `sousdomain.domain.tld` dans `/etc/apache2/sites-available/` en remplaçant la ligne :
 
