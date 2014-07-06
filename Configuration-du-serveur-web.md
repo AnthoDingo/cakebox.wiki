@@ -1,4 +1,4 @@
-### Pour Apache
+### Apache
 
 Configuration de la Cakebox-light pour pouvoir y accéder depuis un sous-domaine. ex: cakebox.domaine.com ou avec un alias domaine.com/cakebox
 
@@ -8,49 +8,55 @@ La solution la plus propre est d'utiliser un sous-domaine qui vous permettra de 
 Soit par le panel de votre hébergeur, soit via bind. Ce tutoriel ne détaille pas la façon de créer un sous-domaine pour votre serveur. 
 
 - Si Apache n'est pas installé sur votre serveur :
-```
+    ```
     apt-get install apache2
-```
+    ```
 
-Une fois l'installation d'Apache  terminé si vous voulez utiliser Cakebox-light avec un sous-domaine rendez vous dans votre dossier d'installation `Cakebox/scripts/apache2.4/` :
+    Une fois l'installation d'Apache  terminé si vous voulez utiliser Cakebox-light avec un sous-domaine rendez vous dans votre dossier d'installation `Cakebox/scripts/apache2.4/` :
 
-	chmod +x apache2.4-subdomain
+    ```
+    chmod +x apache2.4-subdomain
     ./apache2.4-subdomain.sh
+    ```
 
-Avec un Alias :
+    Avec un Alias :
 
-	chmod +x apache2.4-alias
+    ```
+    chmod +x apache2.4-alias
     ./apache2.4-alias.sh
-
+    ```
 
 - Si Apache est déjà installé sur votre serveur :
 
-	* Verifier la version d'Apache `apache2 -v`
+    - Verifier la version d'Apache: `apache2 -v`
 
-	Si la version est de 2.2 :
+        * Si la version est de 2.2
 
-		Pour un sous-domaine
+            * Pour un sous-domaine
+                ```
+                chmod +x apache2.2-subdomain
+                ./apache2.2-subdomain.sh
+                ```
 
-			chmod +x apache2.2-subdomain
-		    ./apache2.2-subdomain.sh
+            * Avec un Alias :
+                ```
+                chmod +x apache2.2-alias
+		./apache2.2-alias.sh
+                ```
 
-		Avec un Alias :
+        * Si la version est de 2.4
 
-			chmod +x apache2.2-alias
-		    ./apache2.2-alias.sh
+            * Pour un sous-domaine
+                ```
+                chmod +x apache2.4-subdomain
+                ./apache2.4-subdomain.sh
+                ```
 
-	Si la version est de 2.4 :
-
-		Pour un sous-domaine
-
-			chmod +x apache2.4-subdomain
-		    ./apache2.4-subdomain.sh
-
-		Avec un Alias :
-
-			chmod +x apache2.4-alias
-		    ./apache2.4-alias.sh
-
+            * Avec un Alias :
+                ```
+                chmod +x apache2.4-alias
+		./apache2.4-alias.sh
+                ```
 
 **Pour ISPConfig:**
 
