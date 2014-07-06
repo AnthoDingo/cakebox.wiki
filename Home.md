@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki de Cakebox-light !
+# Bienvenue sur le wiki !
 
 ## Installation
 * [Installer les prérequis](https://github.com/Cakebox/Cakebox-light/wiki/Installation-des-prerequis)
