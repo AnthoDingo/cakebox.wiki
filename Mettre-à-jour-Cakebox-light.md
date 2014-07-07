@@ -10,7 +10,7 @@ Dans votre dossier Cakebox, lancer simplement la commande `cakebox.sh update`
 
 ```
 git fetch --tags
-$LASTEST=$(git describe --abbrev=0)
+LASTEST=$(git describe --abbrev=0)
 git checkout tags/$LASTEST
 composer self-update
 bower update --allow-root
