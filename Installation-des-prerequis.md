@@ -6,6 +6,7 @@ Rendez vous à la racine de Cakebox et faite :
 
 ```
 wget https://raw.githubusercontent.com/Cakebox/Cakebox-light/master/cakebox.sh
+chmod +x cakebox.sh
 bash cakebox.sh install-full 
 ```
 
