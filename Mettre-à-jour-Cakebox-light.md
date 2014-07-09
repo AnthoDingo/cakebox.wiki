@@ -13,5 +13,6 @@ git fetch --tags
 LASTEST=$(git describe --abbrev=0)
 git checkout tags/$LASTEST
 composer self-update
+composer update
 bower update --allow-root
 ```
