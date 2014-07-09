@@ -5,7 +5,8 @@
 Rendez vous à la racine de Cakebox et faite : 
 
 ```
-bash cakebox.sh install-full $(wget https://raw.githubusercontent.com/Cakebox/Cakebox-light/master/cakebox.sh)
+wget https://raw.githubusercontent.com/Cakebox/Cakebox-light/master/cakebox.sh
+bash cakebox.sh install-full 
 ```
 
 #### Installation manuelle des prérequis : 
