@@ -10,7 +10,7 @@ Puis créer un fichier .htaccess à la racine de cakebox
 
 ```
 AuthName "Page d'administration protégée"
-AuthType Basic`
+AuthType Basic
 AuthUserFile "chemin_cakebox/cakebox/.htpasswd"
 Require valid-user
 ```
