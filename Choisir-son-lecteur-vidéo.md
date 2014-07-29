@@ -1,6 +1,6 @@
 ### Quel lecteur choisir ?
 
-Section importante, vous trouverez ici toutes les informations pour streamer vos vidéos peu importe le format. En effet quoi de plus frustrant que de devoir rapatrier la vidéo en ftp car le lecteur ne lit pas le format.
+Section importante, vous trouverez ici toutes les informations pour streamer vos vidéos. En effet quoi de plus frustrant que de devoir rapatrier la vidéo en ftp car le lecteur ne lit pas le format.
 
 Dorénavant avec Cakebox-light, vous pouvez changer de lecteur à la volée et ainsi prendre le lecteur correspondant à vos besoins. Vous avez aussi la possibilité de choisir le lecteur par défaut pour la lecture de vos vidéos.
 
