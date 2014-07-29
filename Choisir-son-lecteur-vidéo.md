@@ -50,7 +50,7 @@ Choix des sous-titres & audio  <br>
 Il faut se rendre dans le fichier `config/default.php`
 
 Et choisir son lecteur via **$app["player.default_type"]** <br>
-Exemple : $app["player.default_type"] = "divx" pour lancer la lecture via le lecteur divx web player.
+Exemple : `$app["player.default_type"] = "divx"` pour lancer la lecture via le lecteur divx web player.
 
 
 ### Lancement automatique de la vidéo ?
