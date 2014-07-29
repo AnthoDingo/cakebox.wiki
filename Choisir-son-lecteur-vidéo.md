@@ -22,7 +22,7 @@ C'est le lecteur par défaut si vous n'avez ni VLC ni Divx Web Player installés
 
 VLC est couramment installé sur un ordinateur, c'est donc un bon choix pour streamer  si l'extension VLC web player est installée. Le hic c'est le format avi qu'il ne lit pas et un design très très pauvre. 
 
-**Prends en compte les sous-titres directement intégrés s' ils sont activés. Impossible de choisir audio et un autre choix que celui par défaut** 
+**Prends en compte les sous-titres directement intégrés s'ils sont activés par défaut. Impossible de choisir entre différents sous-titres ou pistes audio.** 
 
 ![](http://gyazo.com/b72ac0500b9d1147004002757f71a71e.png)
 
