@@ -6,7 +6,7 @@ Deux solutions :
 
 Dans votre dossier Cakebox, lancer simplement la commande 
 ```
-bash cakebox.sh update $(wget https://raw.githubusercontent.com/Cakebox/ Cakebox-light/master/cakebox.sh)
+bash cakebox.sh update $(wget https://raw.githubusercontent.com/Cakebox/Cakebox-light/master/cakebox.sh)
 ```
 * Manuellement :
 
