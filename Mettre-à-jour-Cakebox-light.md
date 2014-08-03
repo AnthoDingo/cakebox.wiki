@@ -10,7 +10,7 @@ Dans votre dossier Cakebox, lancer simplement la commande `cakebox.sh update`
 
 ```
 git fetch --tags
-git checkout $(git describe --tags $(git rev-list --tags --max-count=1))
+git checkout -b $(git describe --tags $(git rev-list --tags --max-count=1))
 composer self-update
 composer update
 bower update --allow-root
