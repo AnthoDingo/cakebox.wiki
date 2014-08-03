@@ -4,8 +4,10 @@ Deux solutions :
 
 * Automatiquement : 
 
-Dans votre dossier Cakebox, lancer simplement la commande `cakebox.sh update`
-
+Dans votre dossier Cakebox, lancer simplement la commande 
+```
+bash cakebox.sh update $(wget https://raw.githubusercontent.com/Cakebox/ Cakebox-light/master/cakebox.sh)
+```
 * Manuellement :
 
 ```
