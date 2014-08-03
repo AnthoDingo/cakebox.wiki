@@ -24,8 +24,7 @@ bash cakebox.sh install-full $(wget https://raw.githubusercontent.com/Cakebox/Ca
 cd /var/www/
 git clone https://github.com/Cakebox/Cakebox-light.git cakebox
 cd cakebox/
-$LASTEST=$(git describe --abbrev=0)
-git checkout tags/$LASTEST
+git checkout $(git describe --tags $(git rev-list --tags --max-count=1))
 composer.phar install
 bower install # (si vous êtes en root exécuter cette commande : bower install --allow-root #)
 ```
