@@ -7,7 +7,7 @@ Dorénavant avec Cakebox-light, vous pouvez changer de lecteur à la volée et a
 Il y a trois types de lecteur : 
 
 * HTML5 -> **.mp4**, **.webm**, **.ogg** 
-* [VLC Web Player](http://www.videolan.org/vlc/) -> pas le **.avi** 
+* [VLC Web Player](http://www.videolan.org/vlc/) -> **.mkv**, **.avi**, **.mov** ... [liste des formats disponibles](http://fr.wikipedia.org/wiki/VLC_media_player)
 * [Divx Web Player](http://www.divx.com/fr/software/web-player) -> **.mkv**, **.DivX**, **.avi**, **.mov** **.mp4** + format **4K** 
 
 #### HTML5
