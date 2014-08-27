@@ -13,6 +13,7 @@
 * [Mettre à jour Cakebox-light](https://github.com/Cakebox/Cakebox-light/wiki/Mettre-%C3%A0-jour-Cakebox-light)
 
 ### Miscs
+* [Participer à la traduction de Cakebox-light](https://github.com/Cakebox/Cakebox-light/wiki/Participer-%C3%A0-la-traduction)
 * [Sécuriser Cakebox avec une authentification htaccess](https://github.com/Cakebox/Cakebox-light/wiki/S%C3%A9curiser-Cakebox-light-via-htaccess-(BASIC))
 * [Ca fonctionne pas, j'ai une erreur, que faire pour en savoir plus ?](https://github.com/Cakebox/Cakebox-light/wiki/Something-went-wrong)
 
