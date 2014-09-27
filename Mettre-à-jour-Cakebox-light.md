@@ -6,6 +6,7 @@ Deux solutions :
 
 Dans votre dossier Cakebox, lancer simplement la commande 
 ```
+rm cakebox.sh //supprimer l'ancien script de mise à jour
 bash cakebox.sh update $(wget https://raw.githubusercontent.com/Cakebox/Cakebox-light/master/cakebox.sh)
 ```
 * Manuellement :
