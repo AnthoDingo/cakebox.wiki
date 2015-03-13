@@ -67,9 +67,9 @@ Si vous rencontrez une erreur, veuillez vous référer à ce lien [Source PHP](h
 ```
 sudo apt-get install curl git
 cd /tmp
-curl -sS https://getcomposer.org/installer | php
-chmod +x composer.phar
-mv composer.phar /usr/bin/composer.phar
+curl -sS http://getcomposer.org/installer | php
+mv /tmp/composer.phar /usr/bin/composer
+chmod +x /usr/bin/composer
 ```
 
 ***
