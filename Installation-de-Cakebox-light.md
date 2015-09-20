@@ -76,8 +76,8 @@ nginx-vhost.conf.example
 
 Dans le dossier [script](https://github.com/Cakebox/Cakebox-light/tree/master/scripts) de Cakebox pour trouverez deux script d'installation automatique Apache pour :
 
-* [sous-domaine](https://github.com/Cakebox/Cakebox-light/blob/master/scripts/apache-subdomain.sh)
-* [Alias](https://github.com/Cakebox/Cakebox-light/blob/master/scripts/apache-alias.sh)
+* [sous-domaine](https://github.com/Cakebox/cakebox/blob/master/scripts/apache/apache2-subdomain.sh)
+* [Alias](https://github.com/Cakebox/Cakebox-light/blob/master/scripts/apache/apache2-alias.sh)
 
 
 **Attention**: /access/ est très important et ne peut être changé dans la configuration du serveur web sans modifications dans le fichier de configuration de Cakebox ! (variable cakebox.access)
