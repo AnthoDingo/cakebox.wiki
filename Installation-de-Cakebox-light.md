@@ -74,7 +74,7 @@ apache2-vhost.conf.example
 nginx-vhost.conf.example
 ```
 
-Dans le dossier [script](https://github.com/Cakebox/Cakebox-light/tree/master/scripts) de Cakebox pour trouverez deux script d'installation automatique Apache pour :
+Dans le dossier [script](https://github.com/Cakebox/Cakebox-light/tree/master/scripts) de Cakebox pour trouverez dans le dossier apache deux script d'installation automatique Apache pour :
 
 * [sous-domaine](https://github.com/Cakebox/cakebox/blob/master/scripts/apache/apache2-subdomain.sh)
 * [Alias](https://github.com/Cakebox/Cakebox-light/blob/master/scripts/apache/apache2-alias.sh)
