@@ -1,4 +1,4 @@
-# Bienvenue sur le wiki !
+# Bienvenue sur le wiki ! [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Cakebox/cakebox?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=body_badge)
 
 Vous trouverez ici différents guides sur l'utilisation de Cakebox. Les modifications sur le wiki sont ouvertes a tout le monde, si vous voyez des choses à modifier/ajouter n'hésitez pas a contribuer !
 
@@ -20,4 +20,4 @@ Vous trouverez ici différents guides sur l'utilisation de Cakebox. Les modifica
 * [Je souhaite vous envoyer des modifications que j'ai faites au projet, comment faire ?](https://github.com/Cakebox/Cakebox-light/wiki/Submit-your-code)
 
 ### Nous contacter
-* IRC: irc.freenode.net 6667 #Cakebox
+[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Cakebox/cakebox?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=body_badge)
