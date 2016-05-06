@@ -19,5 +19,3 @@ Vous trouverez ici différents guides sur l'utilisation de Cakebox. Les modifica
 * [Ca fonctionne pas, j'ai une erreur, que faire pour en savoir plus ?](https://github.com/Cakebox/Cakebox-light/wiki/Something-went-wrong)
 * [Je souhaite vous envoyer des modifications que j'ai faites au projet, comment faire ?](https://github.com/Cakebox/Cakebox-light/wiki/Submit-your-code)
 
-### Nous contacter
-[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Cakebox/cakebox?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=body_badge)
