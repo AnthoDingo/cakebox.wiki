@@ -1,18 +1,6 @@
 ### Installation version PHP 5.4 ou supérieur
 
-#### Installation automatique des prérequis + cakebox en prime ! :
-
-Rendez vous à la racine de Cakebox et faite : 
-
-```
-wget https://raw.githubusercontent.com/Cakebox/Cakebox-light/master/cakebox.sh
-chmod +x cakebox.sh
-bash cakebox.sh install-full 
-```
-
-#### Installation manuelle des prérequis : 
-
-Si votre version est inférieur à 5.4 ou que PHP n'est pas installé :
+If PHP < 5.4 or PHP not installed :
 
 #####Ubuntu
 	sudo add-apt-repository ppa:ondrej/php5
@@ -23,7 +11,7 @@ Si votre version est inférieur à 5.4 ou que PHP n'est pas installé :
  
       nano /etc/apt/sources.list
 
-Ajouter ces lignes à la fin du fichier :
+Add those lignes at the end of the file:
 
        deb http://packages.dotdeb.org squeeze all
        deb-src http://packages.dotdeb.org squeeze all
@@ -32,12 +20,12 @@ Ajouter ces lignes à la fin du fichier :
 
       nano /etc/apt/sources.list
 
-Ajouter ces lignes à la fin du fichier :
+Add those lignes at the end of the file:
 				
       deb http://packages.dotdeb.org wheezy all
       deb-src http://packages.dotdeb.org wheezy all
 				
-#####Puis sous debian 6 et 7 : 
+#####On debian 6 et 7 : 
 
 	wget http://www.dotdeb.org/dotdeb.gpg
 	sudo apt-key add dotdeb.gpg
@@ -45,12 +33,12 @@ Ajouter ces lignes à la fin du fichier :
 	sudo apt-get upgrade
 	sudo apt-get install php5 php5-curl
 		
-Verifiez votre version PHP
+Check your php version: 
 			
        php -v
 			
 
-Vous devez obtenir : 
+You need to add or better : 
 
 ```
 PHP 5.4.0 (cli) (built: Mar  7 2012 13:07:51)
@@ -58,11 +46,11 @@ Copyright (c) 1997-2012 The PHP Group
 Zend Engine v2.4.0, Copyright (c) 1998-2012 Zend Technologies
 ```
 
-Si vous rencontrez une erreur, veuillez vous référer à ce lien [Source PHP](http://www.dotdeb.org/instructions/)
+If you have some errors, go to [Source PHP](http://www.dotdeb.org/instructions/)
 
 ***
 
-#### Installation Composer 
+#### Install Composer 
 
 ```
 sudo apt-get install curl git
@@ -74,9 +62,7 @@ chmod +x /usr/bin/composer
 
 ***
 
-#### Installation Node.js & npm
-
-NodeJS et npm sont installés pour pourvoir utiliser Bower uniquement.
+#### Install Node.js & npm
 
 #####Ubuntu
 
@@ -97,7 +83,7 @@ NodeJS et npm sont installés pour pourvoir utiliser Bower uniquement.
 
 ***
 
-#### Installation Bower
+#### Install Bower
 
 ```
 sudo npm install -g bower
