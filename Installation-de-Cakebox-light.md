@@ -55,6 +55,6 @@ On the folder [script](https://github.com/Cakebox/Cakebox-light/tree/master/scri
 * [Alias](https://github.com/Cakebox/Cakebox-light/blob/master/scripts/apache/apache2-alias.sh)
 
 
-**Attention**: never remove `/access/`, this will break cakebox-ligth
+**Important**: never remove `/access/`, this will break cakebox-ligth
 
 **4 -** Then access to your Cakebox-ligth !
