@@ -16,7 +16,7 @@ You will find various guides on Cakebox installation . If you see things to chan
 ### Other
 * [Add an user](https://github.com/Cakebox/Cakebox-light/wiki/notfound)
 * [Change the passowrd of an user](https://github.com/Cakebox/Cakebox-light/wiki/notfound)
-* [Participate of Cakebox-light's translate](https://github.com/Cakebox/Cakebox-light/wiki/Participer-%C3%A0-la-traduction)
+* [Participate of Cakebox-light's translate](Participate-to-Cakebox-ligth's-translate)
 * [Secure Cakebox with auth htaccess](https://github.com/Cakebox/Cakebox-light/wiki/S%C3%A9curiser-Cakebox-light-via-htaccess-(BASIC)) if you don't use login
 * [ I get an error , what to do ?](https://github.com/Cakebox/Cakebox-light/wiki/Something-went-wrong)
 * [
