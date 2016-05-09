@@ -1,24 +1,8 @@
-### Comment installer Cakebox-light ?
+### How to install Cakebox-light ?
 
-**IMPORTANT** Assurez vous d'avoir bien installé tous les [packages](https://github.com/Cakebox/Cakebox-light/wiki/Installation-des-prerequis) nécessaire pour l'installation de CakeBox-light
+**IMPORTANT** Be sure you have already all the [packages](https://github.com/Cakebox/Cakebox-light/wiki/Installation-des-prerequis) required for installation of CakeBox-light
 
-#### Installation automatique :
-
-+ Si vous avez installé les prérequis : 
-
-```
-bash cakebox.sh install-cakebox $(wget https://raw.githubusercontent.com/Cakebox/Cakebox-light/master/cakebox.sh)
-```
-
-+ Sinon faite une installation complète :
-
-```
-bash cakebox.sh install-full $(wget https://raw.githubusercontent.com/Cakebox/Cakebox-light/master/cakebox.sh)
-```
-
-#### Installation manuelle : 
-
-**1 -** Depuis votre terminal exécuter les commandes suivantes :
+**1 -** SSH into you serveur then:
 
 ```
 cd /var/www/
@@ -29,30 +13,21 @@ composer install
 bower install # (si vous êtes en root exécuter cette commande : bower install --allow-root #)
 ```
 
-Cakebox est multiusers, mais le fichier de configuration par défaut se trouve a cet endroit : **config/default.php.dist**
+UPDATE[Cakebox est multiusers]UPDATE
 
-Copier le contenu du fichier dans le fichier default.php
+Copy the file default.php.dist into default.php on the same folder
 
 ```
 cp default.php.dist default.php
 ```
 
-Pour gérer le mode multiuser, il faut créer un fichier de configuration pour chaque utilisateur HTTP dans le dossier **config/**
-Le bon fichier de conf sera donc chargé pour tel utilisateur.
-
-exemple :
-```
-config/user1.php
-config/user2.php
-```
-
-**2 -** Ajouter le répertoire contenant vos fichiers a scanner en modifiant cette ligne 
+**2 -** Add scan folder to Cakebox-ligth
 
 ```
 $app["cakebox.root"] = "/var/www/"; // Root directory Cakebox have to scan
 ```
 
-Exemple : 
+Example : 
 
 ```
 $app["cakebox.root"] = "/home/downloads";
@@ -60,7 +35,7 @@ $app["cakebox.root"] = "/home/downloads";
 
 
 
-**3 -** Il ne reste plus qu'a configurer votre serveur web en vous inspirant des exemples présents dans le dépôt.
+**3 -** Configure Apache or Nginx
 
 - Avec Apache 
 
@@ -74,12 +49,12 @@ apache2-vhost.conf.example
 nginx-vhost.conf.example
 ```
 
-Dans le dossier [script](https://github.com/Cakebox/Cakebox-light/tree/master/scripts) de Cakebox pour trouverez dans le dossier apache deux script d'installation automatique Apache pour :
+On the folder [script](https://github.com/Cakebox/Cakebox-light/tree/master/scripts) of Cakebox you can find script to install a subdomain or an alias:
 
 * [sous-domaine](https://github.com/Cakebox/cakebox/blob/master/scripts/apache/apache2-subdomain.sh)
 * [Alias](https://github.com/Cakebox/Cakebox-light/blob/master/scripts/apache/apache2-alias.sh)
 
 
-**Attention**: /access/ est très important et ne peut être changé dans la configuration du serveur web sans modifications dans le fichier de configuration de Cakebox ! (variable cakebox.access)
+**Attention**: never remove `/access/`, this will break cakebox-ligth
 
-**4 -** Pour accéder a votre CakeBox, si vous avez tous bien configuré, il vous suffit de tapez l'adresse **cakebox.yourdomain.com** dans votre navigateur.
+**4 -** Then access to your Cakebox-ligth !
