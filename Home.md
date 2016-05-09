@@ -5,7 +5,7 @@ You will find various guides on Cakebox installation . If you see things to chan
 ### Installation & Configuration
 * [Install prerequisites](https://github.com/Cakebox/Cakebox-light/wiki/Installation-des-prerequis)
 * [Install Cakebox-light](https://github.com/Cakebox/Cakebox-light/wiki/Installation-de-Cakebox-light)
-* [Configure your web server](https://github.com/Cakebox/Cakebox-light/wiki/Configuration-du-serveur-web)
+* [Configure your web server [FR]](https://github.com/Cakebox/Cakebox-light/wiki/Configuration-du-serveur-web)
 
 ### Update
 * [Update Cakebox-Ligth](https://github.com/Cakebox/Cakebox-light/wiki/Mettre-%C3%A0-jour-Cakebox-light)
