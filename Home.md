@@ -1,6 +1,6 @@
-# Bienvenue sur le wiki ! [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Cakebox/cakebox?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=body_badge)
+# Welcome on the wiki ! [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Cakebox/cakebox?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=body_badge)
 
-Vous trouverez ici différents guides sur l'utilisation de Cakebox. Les modifications sur le wiki sont ouvertes a tout le monde, si vous voyez des choses à modifier/ajouter n'hésitez pas a contribuer !
+You will find various guides on Cakebox installation . If you see things to change / add feel free to contribute !
 
 ### Installation & Configuration
 * [Install prerequisites](https://github.com/Cakebox/Cakebox-light/wiki/Installation-des-prerequis)
