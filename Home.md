@@ -6,6 +6,8 @@ You will find various guides on Cakebox installation . If you see things to chan
 * [Install prerequisites](https://github.com/Cakebox/Cakebox-light/wiki/Installation-des-prerequis)
 * [Install Cakebox-light](https://github.com/Cakebox/Cakebox-light/wiki/Installation-de-Cakebox-light)
 * [Configure your web server [FR]](https://github.com/Cakebox/Cakebox-light/wiki/Configuration-du-serveur-web)
+* [Add an user](https://github.com/Cakebox/Cakebox-light/wiki/notfound)
+* [Change the passowrd of an user](https://github.com/Cakebox/Cakebox-light/wiki/notfound)
 
 ### Update
 * [Update Cakebox-Ligth](https://github.com/Cakebox/Cakebox-light/wiki/Mettre-%C3%A0-jour-Cakebox-light)
@@ -14,8 +16,6 @@ You will find various guides on Cakebox installation . If you see things to chan
 * [Bien choisir son lecteur vidéo [FR]](https://github.com/Cakebox/Cakebox-light/wiki/Choisir-son-lecteur-vid%C3%A9o)
 
 ### Other
-* [Add an user](https://github.com/Cakebox/Cakebox-light/wiki/notfound)
-* [Change the passowrd of an user](https://github.com/Cakebox/Cakebox-light/wiki/notfound)
 * [Participate of Cakebox-light's translate](Participate-to-Cakebox-ligth's-translate)
 * [Secure Cakebox with auth htaccess [FR]](https://github.com/Cakebox/Cakebox-light/wiki/S%C3%A9curiser-Cakebox-light-via-htaccess-(BASIC)) if you don't use login
 * [ I get an error , what to do ?](https://github.com/Cakebox/Cakebox-light/wiki/Something-went-wrong)
