@@ -1,17 +1,17 @@
-Cakebox-light dispose maintenant d'un système de traduction. Les langues disponibles sont : français et anglais.
+Cakebox-light has a translate system. Available language : english, french, italian
 
-Si vous avez les capacités de traduire Cakebox-light dans une autre langue vous pouvez participer à l'internationalisation de Cakebox ! 
+If you have the capacity to translate Cakebox-light in another language you can participate !
 
-La traduction se fait très simplement, il vous suffit de vous rendre dans le fichier **languages** : 
+Translate Cakebox is easy, you need to go on folder **languages** : 
 ```
 public/ressources/languages
 ```
 
-Et de créer un fichier `.json` de type : locale-[code ISO 639-1 de la langue](http://fr.wikipedia.org/wiki/Liste_des_codes_ISO_639-1).json
+Then create a file `.json` type : locale-[code ISO 639-1 de la langue](http://fr.wikipedia.org/wiki/Liste_des_codes_ISO_639-1).json
 
-Ensuite il vous suffit de copier dans ce fichier ces lignes et de remplacer les phrases par la langue choisie.
-Pour être sûr de vous, vous pouvez comparer les fichiers `locale-fr.json` et `locale-en.json` et regarder ce qui change.
-Vous avez plus qu'a commit et demander un pull request pour ajouter votre traduction. 
+Then you neeed to copy into a file those ligne and replace the sentances with your language.
+To be sure, you can compare the differents file `locale-fr.json`, `locale-en.json` and check what's the differences.
+Then commit the code, submit a pull request to add your translate.
 ```
 {
     "NAVBAR": {
@@ -20,7 +20,7 @@ Vous avez plus qu'a commit et demander un pull request pour ajouter votre traduc
         "SEARCH": "Search a file"
     },
     "ABOUT_PAGE": {
-        "VERSION": "You use the version <a href='https://github.com/Cakebox/Cakebox-light/releases/tag/v{{ versions.local }}'>{{ versions.local }}</a> of Cakebox-light.",
+        "VERSION": "You use the version <a href='https://github.com/Cakebox/Cakebox-light/releases/tag/v{{ local }}'>{{ local }}</a> of Cakebox-light.",
         "TITLE2": "Design and development",
         "MORE": "Cakekox is developed on our free time, feel free to contribute to the project!",
         "THANKS": "Thanking",
@@ -30,6 +30,7 @@ Vous avez plus qu'a commit et demander un pull request pour ajouter votre traduc
     "BROWSE_PAGE": {
         "REFRESH": "Reload content",
         "SORT": "sort:",
+        "NONE": "none",
         "NAME": "by name",
         "DATE": "by date",
         "SIZE": "by size",
@@ -37,17 +38,21 @@ Vous avez plus qu'a commit et demander un pull request pour ajouter votre traduc
         "COPY": "Copy the file link",
         "ARCHIVE" : "Create an archive of the directory",
         "DOWNLOAD": "Download file",
+        "CREATE_DIR": "Create a folder",
         "DELETE_DIR": "Delete folder",
-        "DELETE_FILE": "Delete file"
+        "DELETE_FILE": "Delete file",
+        "UPLOAD_FILE": "Upload file",
+        "RSS": "RSS"
     },
     "PLAY_PAGE": {
         "BACK": "Back",
+        "PREV": "Previous video",
+        "NEXT": "Next video",
         "DOWNLOAD": "Download file",
         "BETASERIE": {
             "VIEW": "Mark the episode as seen on BetaSeries",
             "NO_VIEW": "Mark the episode as not seen on BetaSeries",
             "SCORE": "Recorded {{ (episode.note.mean || movie.notes.mean) | number:1 }} of 5 ({{ episode.note.total || movie.notes.total }} participant)",
-            "RECORDED": "Recorded ",
             "RELEASED_ON": "Released on "
         }
     },
@@ -66,7 +71,14 @@ Vous avez plus qu'a commit et demander un pull request pour ajouter votre traduc
         "NOT_FOUND": "Nothing in this directory.",
         "SURE": "Are you sure you want to remove this element ?",
         "DELETE_OK": " is deleted.",
-        "DELETE_NOTOK": " does not have the rights to be removed."
+        "DELETE_NOTOK": " does not have the rights to be removed.",
+        "CREATE_DIR_OK": "Folder created",
+        "CREATE_DIR_NOTOK": "Folder not created"
+    },
+    "LOGIN_PAGE": {
+        "CONNEXION": "Connexion",
+        "REGISTER": "Create your account",
+        "INTRO": "You need to be connected to access to your account or "
     }
 }
 ```
