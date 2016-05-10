@@ -16,9 +16,8 @@ You will find various guides on Cakebox. If you want to add or modify things, fe
 * [Bien choisir son lecteur vidéo [FR]](https://github.com/Cakebox/Cakebox-light/wiki/Choisir-son-lecteur-vid%C3%A9o)
 
 ### Other
-* [Participate in Cakebox-light's translation](Participate-to-Cakebox-light's-translate)
+* [Participate in Cakebox-light's translation](Participate-in-Cakebox-light's-translation)
 * [Secure Cakebox with auth htaccess [FR]](https://github.com/Cakebox/Cakebox-light/wiki/S%C3%A9curiser-Cakebox-light-via-htaccess-(BASIC)) if you don't use login
 * [ I get an error , what to do ?](https://github.com/Cakebox/Cakebox-light/wiki/Something-went-wrong)
 * [
 I wish to send you the changes I made to the project](https://github.com/Cakebox/Cakebox-light/wiki/Submit-your-code)
-
