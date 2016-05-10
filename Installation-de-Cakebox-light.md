@@ -1,8 +1,8 @@
 ### How to install Cakebox-light ?
 
-**IMPORTANT** Be sure you have already all the [packages](https://github.com/Cakebox/Cakebox-light/wiki/Installation-des-prerequis) required for installation of CakeBox-light
+**IMPORTANT** Be sure you have already all the [packages](https://github.com/Cakebox/Cakebox-light/wiki/Installation-des-prerequis) required for installation of Cakebox-light
 
-**1 -** SSH into you serveur then:
+**1 -** SSH into you server, then:
 
 ```
 cd /var/www/
@@ -57,4 +57,4 @@ On the folder [script](https://github.com/Cakebox/Cakebox-light/tree/master/scri
 
 **Important**: never remove `/access/`, this will break cakebox-ligth
 
-**4 -** Then access to your Cakebox-ligth !
+**4 -** Then access to your Cakebox-light !
