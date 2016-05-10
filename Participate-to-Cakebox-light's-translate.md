@@ -1,17 +1,17 @@
 Cakebox-light has a translate system. Available language : english, french, italian
 
-If you have the capacity to translate Cakebox-light in another language you can participate !
+If you are able to translate Cakebox-light in another language you can participate !
 
-Translate Cakebox is easy, you need to go on folder **languages** : 
+Translate Cakebox is easy. Go in the folder **languages** : 
 ```
 public/ressources/languages
 ```
 
-Then create a file `.json` type : locale-[code ISO 639-1 de la langue](http://fr.wikipedia.org/wiki/Liste_des_codes_ISO_639-1).json
+Then create a `.json` file type : locale-[code ISO 639-1 de la langue](http://fr.wikipedia.org/wiki/Liste_des_codes_ISO_639-1).json
 
-Then you neeed to copy into a file those ligne and replace the sentances with your language.
-To be sure, you can compare the differents file `locale-fr.json`, `locale-en.json` and check what's the differences.
-Then commit the code, submit a pull request to add your translate.
+Then, you'll need to copy into a file those lines and replace them with your translation.
+If you have a doubt, you can compare the other translations, like `locale-fr.json`, `locale-en.json` and check the differences.
+Then, commit your code and submit a pull request to add your translation.
 ```
 {
     "NAVBAR": {
@@ -22,9 +22,9 @@ Then commit the code, submit a pull request to add your translate.
     "ABOUT_PAGE": {
         "VERSION": "You use the version <a href='https://github.com/Cakebox/Cakebox-light/releases/tag/v{{ local }}'>{{ local }}</a> of Cakebox-light.",
         "TITLE2": "Design and development",
-        "MORE": "Cakekox is developed on our free time, feel free to contribute to the project!",
-        "THANKS": "Thanking",
-        "THANKS_FOR": "for counseling, testing, wiki ... their contributions.",
+        "MORE": "Cakebox is developed on our free time, feel free to contribute to the project!",
+        "THANKS": "Thanks to",
+        "THANKS_FOR": "for their advices, testing, wiki ... their contributions.",
         "THANKS_CANDLE": "for the background and graphics recommendations."
     },
     "BROWSE_PAGE": {
@@ -66,7 +66,7 @@ Then commit the code, submit a pull request to add your translate.
         },
         "LINK_COPY": "The link has been copied",
         "AVAILABLE": " is available!",
-        "BETASERIES_ERROR": "The BetaSeries access are not properly informed in the configuration file.",
+        "BETASERIES_ERROR": "The BetaSeries access are not properly set up in the configuration file.",
         "LOAD_FILE": "Loading files, please wait ...",
         "NOT_FOUND": "Nothing in this directory.",
         "SURE": "Are you sure you want to remove this element ?",
